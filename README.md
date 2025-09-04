@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Javier Sanchez</h1>
-<h3 align="center"> A Full Stack Junior Developer 💻 from Spain</h3>
+<h1 align="center">Hi 👋, I'm Javier</h1>
+<h3 align="center"> A Full Stack Developer 💻 from Spain</h3>
 
 <img src="https://miro.medium.com/v2/resize:fit:1024/1*OohqW5DGh9CQS4hLY5FXzA.png" width="100%" height="500"/>
 
