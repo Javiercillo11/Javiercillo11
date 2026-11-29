@@ -23,7 +23,7 @@
 
 <br/><br/>
 
-[ABOUT](#-about-me)　·　[ARSENAL](#-tech-arsenal)　·　[PROJECTS](#-featured-projects)　·　[STATS](#-github-intelligence)　·　[PORTFOLIO](https://javiercillo11.github.io/Javiercillo11/)
+[ABOUT](#-about-me)　·　[ARSENAL](#-tech-arsenal)　·　[PROJECTS](#-featured-projects)　·　[STATS](#-github-intelligence)　·　[PORTFOLIO](https://javiercillo11.github.io/portfolio/)
 
 </div>
 
