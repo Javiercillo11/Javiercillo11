@@ -1,144 +1,107 @@
-<!--
-  BATMAN / DARK PROFILE KIT
-  1) Replace Javiercillo11 everywhere with your GitHub username.
-  2) Edit the About, projects, stack and contact links below.
-  3) Keep this README in the public repository named exactly like your username.
--->
-
 <div align="center">
 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3B0ZDRoNDM1bDA3d21zMTVkcXc3dWZ5NzV3dHVyamZhZDIzZ2N2biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fuNETxdbEuXK1MzN45/giphy.gif" width="100%" alt="Hello World banner" />
-
-<br/>
-
-<a href="https://github.com/Javiercillo11">
-  <img src="https://komarev.com/ghpvc/?username=Javiercillo11&style=for-the-badge&color=111111&label=PROFILE+VIEWS" alt="Profile views"/>
-</a>
-<a href="https://github.com/Javiercillo11?tab=followers">
-  <img src="https://img.shields.io/github/followers/Javiercillo11?style=for-the-badge&color=111111&labelColor=202020&logo=github" alt="Followers"/>
-</a>
-<a href="https://github.com/Javiercillo11?tab=repositories">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-9B9B9B?style=for-the-badge&labelColor=202020" alt="Status online"/>
+<a href="https://javiercillo11.github.io/portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" width="100%" alt="Hello, World! — Javier Sánchez, Full-stack Developer · IA generativa · Madrid">
+  </picture>
 </a>
 
-<br/><br/>
+<br>
 
-[ABOUT](#-about-me)　·　[ARSENAL](#-tech-arsenal)　·　[PROJECTS](#-featured-projects)　·　[STATS](#-github-intelligence)　·　[PORTFOLIO](https://javiercillo11.github.io/portfolio/)
+**[Portfolio](https://javiercillo11.github.io/portfolio/)**&nbsp;&nbsp;·&nbsp;&nbsp;**[cLoak Studios](https://cloakstudios.app/)**&nbsp;&nbsp;·&nbsp;&nbsp;**[LinkedIn](https://www.linkedin.com/in/francisco-javier-sanchez-vargas-12507a22/)**&nbsp;&nbsp;·&nbsp;&nbsp;**[Email](mailto:fjsanchezv2001@gmail.com)**
 
 </div>
 
----
+<br>
 
-## `> whoami`
+## `❯ whoami`
 
-### 🦇 About me
+I build scalable, secure web applications with **Angular, React, NestJS and Spring Boot**, and I bring LLMs like **Claude** into real products: assistants, agents and process automation.
 
-```text
-Name       : Javier
-Role       : Full Stack Developer
-Mindset    : Build quietly. Ship boldly.
-Base       : Spain
-Mission    : Building useful web applications.
-```
+- 💼&nbsp; Full-stack developer, from the database to the last pixel
+- 🤖&nbsp; Generative AI in production: agents, skills, workflows and token optimisation
+- 🚀&nbsp; Founder of **[cLoak Studios](https://cloakstudios.app/)**: websites, business apps and digital tools for small companies
+- 🎮&nbsp; Lately: real-time 3D on the web with Three.js
 
-I'm a Full Stack Developer from Spain who enjoys building web apps, experimenting with APIs and learning new technologies. Currently exploring Angular and expanding my projects.
+<br>
 
-- 🔭 Currently working on: **Angular projects and API integrations**
-- 🌱 Currently learning: **Angular**
-- 🎯 2026 goal: **Build and ship more full-stack projects**
-- ⚡ Fun fact: **I like exploring APIs and turning them into small apps**
+## `❯ ls ~/projects`
 
-> “It's not who I am underneath, but what I do that defines me.”
+<a href="https://cloakstudios.app/">
+  <img src="assets/projects/cloakstudios.gif" width="100%" alt="cLoak Studios website: scroll through the hero, services and contact sections">
+</a>
 
----
-
-## `> load_arsenal`
-
-### 🧰 Tech arsenal
-
-<!-- Replace/add technologies you actually use. Icons are served by skillicons.dev. -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,firebase,nodejs,php,python,mysql,mongodb,git,linux&theme=dark&perline=6" alt="Technology stack"/>
-</p>
-
----
-
-## `> inspect_projects`
-
-### 🚀 Featured projects
-
-<!-- Replace the sample repository names and descriptions with your real projects. -->
 <table>
   <tr>
-    <td width="50%">
-      <h3>◈ ArcadeSimulator3D</h3>
-      <p>First-person 3D arcade hall in the browser: walk around and play six playable machines.</p>
-      <a href="https://javiercillo11.github.io/ArcadeSimulator3D/">LIVE DEMO ↗</a> · <a href="https://github.com/Javiercillo11/ArcadeSimulator3D">SOURCE CODE ↗</a>
-    </td>
-    <td width="50%">
-      <h3>◈ Gestion-Usuarios-Java-Angular</h3>
-      <p>Full-stack user management: Angular 18 + Spring Boot 3, login, CRUD and REST API.</p>
-      <a href="https://github.com/Javiercillo11/Gestion-Usuarios-Java-Angular">SOURCE CODE ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>◈ Pokedex-JavaScript</h3>
-      <p>Web Pokédex consuming the PokeAPI, with pagination and search by name or ID.</p>
-      <a href="https://github.com/Javiercillo11/Pokedex-JavaScript">SOURCE CODE ↗</a>
-    </td>
-    <td width="50%">
-      <h3>◈ cLoakStudiosWeb</h3>
-      <p>cLoak Studios website built with Astro.</p>
-      <a href="https://github.com/Javiercillo11/cLoakStudiosWeb">SOURCE CODE ↗</a>
+    <td>
+      <h3>cLoak Studios</h3>
+      Website for my digital studio: services, a contact funnel and WhatsApp integration, with a space-themed, purple identity. Built with Astro.
+      <br><br>
+      <a href="https://cloakstudios.app/"><b>Live ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Javiercillo11/cLoakStudiosWeb">Code</a>&nbsp;&nbsp;·&nbsp;&nbsp;<code>Astro</code> <code>TypeScript</code> <code>CSS</code>
     </td>
   </tr>
 </table>
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://javiercillo11.github.io/ArcadeSimulator3D/"><img src="assets/projects/arcade.jpg" alt="First-person view of the 3D arcade hall with arcade cabinets, air hockey and skee-ball"></a>
+      <h3>Arcade Simulator 3D</h3>
+      A first-person arcade hall in the browser. Walk around and play six machines: maze, platforms, brick breaker, air hockey, skee-ball and a claw machine.
+      <br><br>
+      <a href="https://javiercillo11.github.io/ArcadeSimulator3D/"><b>Play ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Javiercillo11/ArcadeSimulator3D">Code</a>&nbsp;&nbsp;·&nbsp;&nbsp;<code>Three.js</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://javiercillo11.github.io/portfolio/"><img src="assets/projects/portfolio.gif" alt="Portfolio site scrolling through about, skills and experience, then switching to dark mode"></a>
+      <h3>Portfolio</h3>
+      My personal site: experience, skills, projects and downloadable CV, in Spanish and English, with light and dark themes.
+      <br><br>
+      <a href="https://javiercillo11.github.io/portfolio/"><b>Visit ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Javiercillo11/portfolio">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Javiercillo11/Gestion-Usuarios-Java-Angular"><img src="assets/projects/gestion-usuarios.svg" alt="Spring Boot UserController code with the project's stack: Angular 18, Spring Boot 3, Java, TypeScript, Docker"></a>
+      <h3>Gestión de Usuarios</h3>
+      Full-stack user management: login, CRUD, business validations and a REST API between an Angular 18 frontend and a Spring Boot 3 backend.
+      <br><br>
+      <a href="https://github.com/Javiercillo11/Gestion-Usuarios-Java-Angular"><b>Code ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<code>Angular</code> <code>Spring Boot</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Javiercillo11/Pokedex-JavaScript"><img src="assets/projects/pokedex.gif" alt="Pokédex browsing the paginated list, then searching for Pikachu"></a>
+      <h3>Pokédex</h3>
+      A web Pokédex on top of the PokeAPI: paginated browsing and search by name or ID.
+      <br><br>
+      <a href="https://github.com/Javiercillo11/Pokedex-JavaScript"><b>Code ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<code>JavaScript</code> <code>REST API</code>
+    </td>
+  </tr>
+</table>
 
-## `> github_intelligence --live`
+<p align="right"><a href="https://github.com/Javiercillo11?tab=repositories">All repositories →</a></p>
 
-### 📡 GitHub intelligence
+## `❯ cat stack.txt`
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Javiercillo11&show_icons=true&hide_border=true&bg_color=0d1117&title_color=eeeeee&text_color=9b9b9b&icon_color=bbbbbb&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javiercillo11&layout=compact&hide_border=true&bg_color=0d1117&title_color=eeeeee&text_color=9b9b9b" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com?user=Javiercillo11&hide_border=true&background=0D1117&ring=BBBBBB&fire=FFFFFF&currStreakLabel=EEEEEE&sideLabels=9B9B9B&dates=777777" alt="GitHub streak"/>
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Javiercillo11&bg_color=0d1117&color=bbbbbb&line=777777&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph"/>
-</div>
-
----
-
-## `> run_contribution_snake`
-
-### 🐍 Contribution snake
-
-<!-- Generated daily by .github/workflows/snake.yml. The workflow commits the SVGs to the output branch. -->
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=angular,react,ts,js,nodejs,nestjs,spring,java,laravel,php,py,astro,threejs,html,css,mysql,postgres,mongodb,firebase,docker,git,linux&theme=light&perline=11">
+    <img src="https://skillicons.dev/icons?i=angular,react,ts,js,nodejs,nestjs,spring,java,laravel,php,py,astro,threejs,html,css,mysql,postgres,mongodb,firebase,docker,git,linux&theme=dark&perline=11" alt="Angular, React, TypeScript, JavaScript, Node.js, NestJS, Spring, Java, Laravel, PHP, Python, Astro, Three.js, HTML, CSS, MySQL, PostgreSQL, MongoDB, Firebase, Docker, Git, Linux">
   </picture>
-</div>
+</p>
 
----
+## `❯ git log --stats`
 
-## `> establish_connection`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/stats-light.svg">
+  <img src="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/stats-dark.svg" width="100%" alt="GitHub activity: contributions, streak, public repositories, commits, last 26 weeks and top languages">
+</picture>
 
-### 📬 Find me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/Javiercillo11/Javiercillo11/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating the contribution graph">
+</picture>
 
-<div align="center">
-  <a href="https://github.com/Javiercillo11"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/francisco-javier-sanchez-vargas-12507a22/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:fjsanchezv2001@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <br/><br/>
-  <sub>THE NIGHT IS DARKEST JUST BEFORE THE DAWN.</sub>
-</div>
+<p align="center"><sub>Stats and snake are regenerated daily by <a href=".github/workflows/profile-assets.yml">a GitHub Action</a>.</sub></p>
