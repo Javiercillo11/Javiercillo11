@@ -1,12 +1,6 @@
 <div align="center">
 
-<a href="https://javiercillo11.github.io/portfolio/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-dark.svg" width="100%" alt="Hello, World! — Javier Sánchez, Full-stack Developer · IA generativa · Madrid">
-  </picture>
-</a>
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3B0ZDRoNDM1bDA3d21zMTVkcXc3dWZ5NzV3dHVyamZhZDIzZ2N2biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fuNETxdbEuXK1MzN45/giphy.gif" width="100%" alt="Hello World banner" />
 
 <br>
 
