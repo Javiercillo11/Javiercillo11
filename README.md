@@ -24,16 +24,16 @@ I build scalable, secure web applications with **Angular, React, NestJS and Spri
 ## `❯ ls ~/projects`
 
 <a href="https://cloakstudios.app/">
-  <img src="assets/projects/cloakstudios.gif" width="100%" alt="cLoak Studios website: scroll through the hero, services and contact sections">
+  <img src="assets/projects/cloakstudios.webp" width="100%" alt="cLoak Studios website: the welcome screen in drifting fog, a scroll-driven descent around a snowy mountain peak and the contact call to action">
 </a>
 
 <table>
   <tr>
     <td>
       <h3>cLoak Studios</h3>
-      Website for my digital studio: services, a contact funnel and WhatsApp integration, with a space-themed, purple identity. Built with Astro.
+      Immersive website for my digital studio: a scroll-driven descent around a snowy mountain that tells the services one station at a time. Blender/Cycles prerendered sequences with real-time WebGPU clouds and fog on top, and a contact form wired to the studio's management app.
       <br><br>
-      <a href="https://cloakstudios.app/"><b>Live ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Javiercillo11/cLoakStudiosWeb">Code</a>&nbsp;&nbsp;·&nbsp;&nbsp;<code>Astro</code> <code>TypeScript</code> <code>CSS</code>
+      <a href="https://cloakstudios.app/"><b>Live ↗</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/Javiercillo11/cLoakStudiosWeb">Code</a>&nbsp;&nbsp;·&nbsp;&nbsp;<code>Three.js</code> <code>WebGPU</code> <code>Svelte</code> <code>TypeScript</code> <code>Blender</code>
     </td>
   </tr>
 </table>
